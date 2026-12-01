@@ -6,7 +6,7 @@ require (
 	cloud.google.com/go/firestore v1.29.1
 	github.com/go-chi/chi v4.1.2+incompatible
 	github.com/go-jose/go-jose/v4 v4.1.6
-	github.com/pomerium/sdk-go v0.0.10-0.20261124020402-0b8daee4a71d
+	github.com/pomerium/sdk-go v0.0.10-0.20261201191421-9c95b646f638
 	github.com/pomerium/webauthn v0.0.0-20261102213307-a62a88383d37
 	github.com/rs/zerolog v1.35.1
 	github.com/samber/slog-zerolog v1.0.0
