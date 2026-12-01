@@ -211,7 +211,7 @@ func (srv *Server) serveAPIVerifyInfo(w http.ResponseWriter, r *http.Request) {
 
 func getUnverifiedIdentity(r *http.Request) *sdk.Identity {
 	identity := new(sdk.Identity)
-	jwt, err := jose.ParseSigned(sdk.TokenFromHeader(r), signatureAlgorithms)
+	jwt, err := jose.ParseSignedCompact(sdk.TokenFromHeader(r), signatureAlgorithms)
 	if err != nil {
 		log.Err(err).Msg("error parsing JWT assertion header")
 		return identity
