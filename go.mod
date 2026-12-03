@@ -1,12 +1,12 @@
 module github.com/pomerium/verify
 
-go 1.26.9
+go 1.27.0
 
 require (
 	cloud.google.com/go/firestore v1.29.1
 	github.com/go-chi/chi v4.1.2+incompatible
 	github.com/go-jose/go-jose/v4 v4.1.9
-	github.com/pomerium/sdk-go v0.0.10-0.20261201191421-9c95b646f638
+	github.com/pomerium/sdk-go v0.0.10-0.20261203200436-fe275bda64f0
 	github.com/pomerium/webauthn v0.0.0-20261201201551-1f6d9aa009a1
 	github.com/rs/zerolog v1.35.1
 	github.com/samber/slog-zerolog v1.0.0
