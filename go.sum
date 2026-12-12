@@ -145,10 +145,10 @@ github.com/pomerium/pomerium/pkg/grpc/config v0.34.1-0.20261208225326-aad6bfb407
 github.com/pomerium/pomerium/pkg/grpc/config v0.34.1-0.20261208225326-aad6bfb407c6/go.mod h1:BF3tN530yhDn2FDbIYki40Eews4omad7+UxkxzuZZWY=
 github.com/pomerium/pomerium/pkg/grpc/databroker v0.34.1-0.20261208225326-aad6bfb407c6 h1:uyA7W7a1UmlwdgHUwOJnw5F2ygZKaSIJMF7ug4iO/8k=
 github.com/pomerium/pomerium/pkg/grpc/databroker v0.34.1-0.20261208225326-aad6bfb407c6/go.mod h1:gVOi/xcpN5VKXQ50VRt88MwyHR9spzZOBdUXv34+2Yk=
-github.com/pomerium/sdk-go v0.0.10-0.20261208230807-cfe5e12383b1 h1:1DkvczF8Oupu7fidZvmbWy4zpWJQofA9tk3r3LTqt18=
-github.com/pomerium/sdk-go v0.0.10-0.20261208230807-cfe5e12383b1/go.mod h1:mToj6hVmlVEr7Nzc0MzAQZWlvaM1sJSgt4U0Fg3pspg=
-github.com/pomerium/webauthn v0.0.0-20261201201551-1f6d9aa009a1 h1:KTEfvaK/jvisZV8DtyQzhIaFtWsRgJKMm5q/r3jlpKs=
-github.com/pomerium/webauthn v0.0.0-20261201201551-1f6d9aa009a1/go.mod h1:RXf93BsamcMWo1laheKJYUuRs7F+sHXZ/FFBvWm5nA4=
+github.com/pomerium/sdk-go v0.0.10-0.20261211011132-a54f70a3ccaf h1:8i6sUwHFXjjHTMfVXaUhc9wNWtABURstywZoMLC2BQk=
+github.com/pomerium/sdk-go v0.0.10-0.20261211011132-a54f70a3ccaf/go.mod h1:mToj6hVmlVEr7Nzc0MzAQZWlvaM1sJSgt4U0Fg3pspg=
+github.com/pomerium/webauthn v0.0.0-20261211034924-986f30c85a7c h1:NIg7ruz4u8OxPgBkfW1bq2U60rs6n05u8VGaqqWqWi4=
+github.com/pomerium/webauthn v0.0.0-20261211034924-986f30c85a7c/go.mod h1:RXf93BsamcMWo1laheKJYUuRs7F+sHXZ/FFBvWm5nA4=
 github.com/power-devops/perfstat v0.0.0-20240221224432-82ca36839d55 h1:o4JXh1EVt9k/+g42oCprj/FisM4qX9L3sZB3upGN2ZU=
 github.com/power-devops/perfstat v0.0.0-20240221224432-82ca36839d55/go.mod h1:OmDBASR4679mdNQnz2pUhc2G8CO2JrUAVFDRBDP/hJE=
 github.com/rs/zerolog v1.35.1 h1:m7xQeoiLIiV0BCEY4Hs+j2NG4Gp2o2KPKmhnnLiazKI=
