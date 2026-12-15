@@ -60,8 +60,11 @@ func (srv *Server) initRouter() {
 		Logger: slog.New(slogzerolog.Option{
 			Level: slog.LevelDebug,
 		}.NewZerologHandler()),
-		JWKSEndpoint: srv.cfg.jwksEndpoint,
-		Expected:     expected,
+		// JWKSEndpoint takes priority; when it's unset the fetcher infers the
+		// endpoint from the JWT's issuer claim.
+		JWKSEndpoint:   srv.cfg.jwksEndpoint,
+		JWKFetcherFunc: newJWKFetcher(client, datastore),
+		Expected:       expected,
 	})
 	if err != nil {
 		log.Fatal().Err(err).Send()
