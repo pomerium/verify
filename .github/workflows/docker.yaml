@@ -9,6 +9,9 @@ on:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
     outputs:
       meta_json: ${{ steps.meta.outputs.json }}
 
@@ -41,7 +44,8 @@ jobs:
         uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3.0.0
         with:
           project_id: ${{ secrets.GCP_PRODUCTION_PROJECT_ID }}
-          credentials_json: ${{ secrets.GCP_SERVICE_ACCOUNT }}
+          workload_identity_provider: projects/95775604221/locations/global/workloadIdentityPools/github-actions/providers/github
+          service_account: github-verify-access@pomerium-github.iam.gserviceaccount.com
 
       - name: gcloud sdk
         if: ${{ github.event_name != 'pull_request' }}
@@ -73,6 +77,9 @@ jobs:
     runs-on: ubuntu-latest
     if: ${{ github.event_name != 'pull_request' }}
     needs: publish
+    permissions:
+      contents: read
+      id-token: write
     steps:
       - name: checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -81,7 +88,8 @@ jobs:
         uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3.0.0
         with:
           project_id: ${{ secrets.GCP_PRODUCTION_PROJECT_ID }}
-          credentials_json: ${{ secrets.GCP_SERVICE_ACCOUNT }}
+          workload_identity_provider: projects/95775604221/locations/global/workloadIdentityPools/github-actions/providers/github
+          service_account: github-verify-access@pomerium-github.iam.gserviceaccount.com
 
       - name: gcloud sdk
         uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
