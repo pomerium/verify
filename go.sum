@@ -147,6 +147,8 @@ github.com/pomerium/pomerium/pkg/grpc/databroker v0.34.1-0.20261208225326-aad6bf
 github.com/pomerium/pomerium/pkg/grpc/databroker v0.34.1-0.20261208225326-aad6bfb407c6/go.mod h1:gVOi/xcpN5VKXQ50VRt88MwyHR9spzZOBdUXv34+2Yk=
 github.com/pomerium/sdk-go v0.0.10-0.20261208230807-cfe5e12383b1 h1:1DkvczF8Oupu7fidZvmbWy4zpWJQofA9tk3r3LTqt18=
 github.com/pomerium/sdk-go v0.0.10-0.20261208230807-cfe5e12383b1/go.mod h1:mToj6hVmlVEr7Nzc0MzAQZWlvaM1sJSgt4U0Fg3pspg=
+github.com/pomerium/sdk-go v0.0.10-0.20261215185010-d1d663ce077c h1:IGkGtRIoa5z+5n30+wu+Rbbt9voXS1uK+EBDtM1v2uE=
+github.com/pomerium/sdk-go v0.0.10-0.20261215185010-d1d663ce077c/go.mod h1:mToj6hVmlVEr7Nzc0MzAQZWlvaM1sJSgt4U0Fg3pspg=
 github.com/pomerium/webauthn v0.0.0-20261201201551-1f6d9aa009a1 h1:KTEfvaK/jvisZV8DtyQzhIaFtWsRgJKMm5q/r3jlpKs=
 github.com/pomerium/webauthn v0.0.0-20261201201551-1f6d9aa009a1/go.mod h1:RXf93BsamcMWo1laheKJYUuRs7F+sHXZ/FFBvWm5nA4=
 github.com/power-devops/perfstat v0.0.0-20240221224432-82ca36839d55 h1:o4JXh1EVt9k/+g42oCprj/FisM4qX9L3sZB3upGN2ZU=
