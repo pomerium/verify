@@ -26,7 +26,7 @@ jobs:
           flavor: |
             latest=true
           images: |
-            gcr.io/pomerium-registry/verify
+            us-central1-docker.pkg.dev/pomerium-public-prd/verify/verify
             pomerium/verify
           tags: |
             type=ref,event=branch
@@ -45,7 +45,7 @@ jobs:
         with:
           project_id: ${{ secrets.GCP_PRODUCTION_PROJECT_ID }}
           workload_identity_provider: projects/95775604221/locations/global/workloadIdentityPools/github-actions/providers/github
-          service_account: github-verify-access@pomerium-github.iam.gserviceaccount.com
+          service_account: verify-deploy@pomerium-verify-prd.iam.gserviceaccount.com
 
       - name: gcloud sdk
         if: ${{ github.event_name != 'pull_request' }}
@@ -53,7 +53,7 @@ jobs:
 
       - name: gcloud docker setup
         if: ${{ github.event_name != 'pull_request' }}
-        run: gcloud auth configure-docker
+        run: gcloud auth configure-docker us-central1-docker.pkg.dev
 
       - name: Login to DockerHub
         if: ${{ github.event_name != 'pull_request' }}
@@ -89,7 +89,7 @@ jobs:
         with:
           project_id: ${{ secrets.GCP_PRODUCTION_PROJECT_ID }}
           workload_identity_provider: projects/95775604221/locations/global/workloadIdentityPools/github-actions/providers/github
-          service_account: github-verify-access@pomerium-github.iam.gserviceaccount.com
+          service_account: verify-deploy@pomerium-verify-prd.iam.gserviceaccount.com
 
       - name: gcloud sdk
         uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
@@ -100,4 +100,4 @@ jobs:
         with:
           image: ${{ fromJSON(needs.publish.outputs.meta_json).tags[0] }}
           service: verify
-          flags: "--allow-unauthenticated --service-account=verify-runtime@pomerium-verify-prd.iam.gserviceaccount.com"
+          flags: "--service-account=verify-runtime@pomerium-verify-prd.iam.gserviceaccount.com"
