@@ -100,4 +100,4 @@ jobs:
         with:
           image: ${{ fromJSON(needs.publish.outputs.meta_json).tags[0] }}
           service: verify
-          flags: "--allow-unauthenticated"
+          flags: "--allow-unauthenticated --service-account=verify-runtime@pomerium-verify-prd.iam.gserviceaccount.com"
