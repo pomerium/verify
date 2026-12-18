@@ -3,6 +3,7 @@ FROM --platform=$BUILDPLATFORM node:26.15.1-bookworm@sha256:6b66aa7127c32ec7d85f
 WORKDIR /build
 
 COPY Makefile ./Makefile
+COPY scripts/npm-ci-if-needed ./scripts/npm-ci-if-needed
 
 COPY ./ui/ ./ui/
 RUN --mount=type=cache,target=/root/.npm \
