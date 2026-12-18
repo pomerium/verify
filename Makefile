@@ -23,11 +23,11 @@ build-ui: npm-install
 	@echo "==> $@"
 	cd ui; npm run build
 
-# Initial yarn install
+# Install npm dependencies (skipped when node_modules is up to date)
 .PHONY: npm-install
 npm-install:
 	@echo "==> $@"
-	cd ui; npm ci
+	./scripts/npm-ci-if-needed
 
 # Run go tests
 .PHONY: test

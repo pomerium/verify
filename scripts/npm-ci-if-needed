@@ -1,0 +1,33 @@
+#!/bin/bash
+# Runs `npm ci` in the ui directory only when node_modules is missing or out of
+# date with respect to package.json, package-lock.json or the node version.
+set -euo pipefail
+
+_project_root="$(cd "$(dirname "${BASH_SOURCE[0]}")" >/dev/null 2>&1 && pwd)/.."
+_ui_dir="$_project_root/ui"
+_stamp_file="$_ui_dir/node_modules/.npm-ci-stamp"
+
+compute-hash() {
+	local _sha256
+	if command -v sha256sum >/dev/null 2>&1; then
+		_sha256=(sha256sum)
+	else
+		_sha256=(shasum -a 256)
+	fi
+
+	{
+		node --version
+		cat "$_ui_dir/package.json" "$_ui_dir/package-lock.json"
+	} | "${_sha256[@]}" | cut -d ' ' -f1
+}
+
+_hash="$(compute-hash)"
+
+if [[ "${FORCE:-}" != "1" && -f "$_stamp_file" && "$(cat "$_stamp_file")" == "$_hash" ]]; then
+	echo "node_modules is up to date, skipping npm ci"
+	exit 0
+fi
+
+cd "$_ui_dir"
+npm ci
+echo "$_hash" >"$_stamp_file"

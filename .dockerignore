@@ -10,6 +10,7 @@ Dockerfile
 .dockerignore
 examples
 scripts
+!scripts/npm-ci-if-needed
 bin
 coverage.txt
 firebase.json
