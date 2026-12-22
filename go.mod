@@ -6,7 +6,7 @@ require (
 	cloud.google.com/go/firestore v1.29.2
 	github.com/go-chi/chi v4.1.2+incompatible
 	github.com/go-jose/go-jose/v4 v4.1.9
-	github.com/pomerium/sdk-go v0.0.11-0.20261218161109-e990dd3dbe6f
+	github.com/pomerium/sdk-go v0.0.11-0.20261222144830-fb7c5713a371
 	github.com/pomerium/webauthn v0.0.0-20261217232949-1922d3ff74b6
 	github.com/rs/zerolog v1.35.1
 	github.com/samber/slog-zerolog v1.0.0
@@ -75,8 +75,8 @@ require (
 	github.com/opencontainers/go-digest v1.0.0 // indirect
 	github.com/opencontainers/image-spec v1.1.1 // indirect
 	github.com/planetscale/vtprotobuf v0.6.1-0.20240319094008-0393e58bdf10 // indirect
-	github.com/pomerium/pomerium/pkg/grpc/config v0.34.1-0.20261218004008-ecb5b125b7f0 // indirect
-	github.com/pomerium/pomerium/pkg/grpc/databroker v0.34.1-0.20261218004008-ecb5b125b7f0 // indirect
+	github.com/pomerium/pomerium/pkg/grpc/config v0.34.1-0.20261221131533-6f45ce9ca5ab // indirect
+	github.com/pomerium/pomerium/pkg/grpc/databroker v0.34.1-0.20261221131533-6f45ce9ca5ab // indirect
 	github.com/power-devops/perfstat v0.0.0-20240221224432-82ca36839d55 // indirect
 	github.com/samber/lo v1.38.1 // indirect
 	github.com/shirou/gopsutil/v4 v4.26.6 // indirect
