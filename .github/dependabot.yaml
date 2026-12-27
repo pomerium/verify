@@ -4,9 +4,6 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly"
-    cooldown:
-      default-days: 7
-    open-pull-requests-limit: 10
     groups:
       docker:
         patterns:
@@ -22,9 +19,6 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly"
-    cooldown:
-      default-days: 7
-    open-pull-requests-limit: 10
     groups:
       github-actions:
         patterns:
@@ -37,9 +31,6 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly"
-    cooldown:
-      default-days: 7
-    open-pull-requests-limit: 10
     groups:
       go:
         patterns:
@@ -54,11 +45,14 @@ updates:
       interval: "monthly"
     cooldown:
       default-days: 7
-    open-pull-requests-limit: 10
+      semver-major-days: 14
     groups:
       npm:
         patterns:
           - "*"
+        update-types:
+          - "minor"
+          - "patch"
       npm-security:
         applies-to: security-updates
         patterns:
