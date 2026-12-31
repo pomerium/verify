@@ -29,7 +29,7 @@ import (
 
 // signatureAlgorithms are the algorithms Pomerium signs JWT assertions with.
 var signatureAlgorithms = []jose.SignatureAlgorithm{
-	jose.ES256, jose.ES384, jose.RS256,
+	jose.ES256, jose.ES384, jose.ES512, jose.RS256,
 	jose.MLDSA44, jose.MLDSA65, jose.MLDSA87,
 }
 
