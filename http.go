@@ -27,9 +27,11 @@ import (
 	sdk "github.com/pomerium/sdk-go"
 )
 
-// signatureAlgorithms are the algorithms Pomerium signs JWT assertions with:
-// ES256 for an EC P-256 signing key, RS256 for an RSA one.
-var signatureAlgorithms = []jose.SignatureAlgorithm{jose.ES256, jose.RS256}
+// signatureAlgorithms are the algorithms Pomerium signs JWT assertions with.
+var signatureAlgorithms = []jose.SignatureAlgorithm{
+	jose.ES256, jose.ES384, jose.ES512, jose.RS256,
+	jose.MLDSA44, jose.MLDSA65, jose.MLDSA87,
+}
 
 //go:embed ui/dist
 var uiFS embed.FS
