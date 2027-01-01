@@ -1,5 +1,5 @@
 # The UI output is plain JS, so build it once on the native platform.
-FROM --platform=$BUILDPLATFORM node:26.15.1-bookworm@sha256:6b66aa7127c32ec7d85f8848f27144d574d5a8dae9616489ade726b912329eae AS ui
+FROM --platform=$BUILDPLATFORM node:26.15.1-bookworm@sha256:46b1474ea201f33d5e7e48161021d9951de265d886ec0e638ebfb430ac3e84be AS ui
 WORKDIR /build
 
 COPY Makefile ./Makefile
@@ -10,7 +10,7 @@ RUN --mount=type=cache,target=/root/.npm \
     make build-ui
 
 # Go cross-compiles natively, so build on the native platform for the target.
-FROM --platform=$BUILDPLATFORM golang:1.27.5-bookworm@sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.5-bookworm@sha256:d545147393d9f53226bb60624f0f53a6173493c9d3eb456ec800e15b9152036e AS build
 WORKDIR /build
 
 COPY . .
